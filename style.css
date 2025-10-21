@@ -1,0 +1,25 @@
+
+body{
+    background-color:white;
+}
+.gap{
+    margin: 80px;
+    text-align: center;
+}
+
+
+.hero{
+    background-image: url(pasta.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 300px;
+    width: 700px;
+    margin-top: 200px;
+    margin-left:25% ;
+}
+.logo{
+    font-size: 1.9rem;
+}
+.logo span {
+    color: red;
+}

@@ -1,0 +1,21 @@
+
+body{
+    background-color: antiquewhite;
+}
+.travel{
+    margin: 100px;
+    text-align: center;
+    font-size: 2rem;
+}
+.hero{
+    background-image: url(zanzibar\(tanzanie\).jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 700px;
+    height: 400px;
+    margin-top: 205px;
+    text-align: center;
+    padding: 20px;
+    margin-left: 25%;
+    
+}
